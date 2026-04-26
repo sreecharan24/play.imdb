@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "IMDB Play Button",
+  "version": "1.0",
+  "description": "Adds a floating Play button on IMDB pages to redirect to playimdb.com",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.imdb.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
